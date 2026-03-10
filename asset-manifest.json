@@ -1,0 +1,29 @@
+{
+  "files": {
+    "main.css": "./static/css/main.9c0c5642.css",
+    "main.js": "./static/js/main.05b7e586.js",
+    "static/media/present_diamond.png": "./static/media/present_diamond.844c125c8abbd3aec19a.png",
+    "static/media/present_frog.png": "./static/media/present_frog.08f1c916cff8aeb2f836.png",
+    "static/media/present_hat.png": "./static/media/present_hat.59c271b26f6edaf0e88e.png",
+    "static/media/banner.svg": "./static/media/banner.c28755792853b23d346f.svg",
+    "static/media/sprite.svg": "./static/media/sprite.b5b89625b4f061bc0bb46401a3a5710f.svg",
+    "static/media/add2basket.svg": "./static/media/add2basket.94514df144743248d5b7d852925ef807.svg",
+    "static/media/filters.svg": "./static/media/filters.f12544ceafefb4565eeb05d8fbf2f98b.svg",
+    "static/media/filters_sticks.svg": "./static/media/filters_sticks.02d67913f56440fec0f03c89e5e6a310.svg",
+    "static/media/tap_icon.svg": "./static/media/tap_icon.16aa1a65a5dff83b4e58a013a2b3ab6a.svg",
+    "static/media/tab_market.svg": "./static/media/tab_market.976eca7dd7365dcd1920485eb0917e5d.svg",
+    "static/media/profile.svg": "./static/media/profile.1f2383df9e6df408d5c099f1cfc67f78.svg",
+    "static/media/balance_plus.svg": "./static/media/balance_plus.ff8c76abc9ec86f3cdd13f9337757077.svg",
+    "static/media/balance_min.svg": "./static/media/balance_min.7f327d37e638295d4fb3e51c2a4b54a7.svg",
+    "index.html": "./index.html",
+    "static/media/search.svg": "./static/media/search.0d08d6dab9979b810656fb5958323880.svg",
+    "static/media/favourite.svg": "./static/media/favourite.320ebdeb500d2074db37f028ebf9db7b.svg",
+    "static/media/back.svg": "./static/media/back.3846fc6b7ca78d0dd99059657111f6b5.svg",
+    "main.9c0c5642.css.map": "./static/css/main.9c0c5642.css.map",
+    "main.05b7e586.js.map": "./static/js/main.05b7e586.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9c0c5642.css",
+    "static/js/main.05b7e586.js"
+  ]
+}
